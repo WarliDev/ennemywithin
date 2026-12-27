@@ -1,8 +1,6 @@
 ---
-title: Welcome
 publish: true
+created: 2026-12-27T15:34:55.051Z
+modified: 2026-12-27T15:49:23.016Z
 ---
 
-Welcome to your Quartz site! This is your home page.
-
-Edit this note in Obsidian, then publish it with Quartz Syncer.
